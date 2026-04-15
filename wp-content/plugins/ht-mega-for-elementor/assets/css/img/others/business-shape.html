@@ -203,6 +203,15 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <link rel='stylesheet' id='elementor-gf-local-roboto-css' href='https://olatechs.co.in/smooth/wp-content/uploads/elementor/google-fonts/css/roboto.css?ver=1756978048' media='all' />
 <link rel='stylesheet' id='elementor-gf-local-robotoslab-css' href='https://olatechs.co.in/smooth/wp-content/uploads/elementor/google-fonts/css/robotoslab.css?ver=1756978055' media='all' />
 
+<style id="global-fixes">
+/* Global Background Updates */
+body, .site-content, .ast-container, #content, .elementor-page { background-color: #FFFFFF !important; }
+#content .elementor-section:nth-of-type(even), #content .e-con.e-parent:nth-of-type(even) { background-color: #FAF2EB !important; }
+/* Fix mobile dropdown z-index */
+.ekit-template-content-header, .elementor-nav-menu--dropdown, .ast-main-header-wrap { position: relative; z-index: 99999 !important; }
+/* Ensure logo visibility */
+.ekit-template-content-header img { max-width: 100%; height: auto; display: block; opacity: 1 !important; visibility: visible !important; }
+</style>
 </head>
 
 <body itemtype='https://schema.org/WebPage' itemscope='itemscope' class="error404 wp-theme-astra ast-desktop ast-separate-container ast-two-container ast-no-sidebar astra-4.11.10 ast-inherit-site-logo-transparent ast-hfb-header elementor-default elementor-kit-6">
@@ -220,7 +229,10 @@ class="hfeed site" id="page">
 		<div class="has_eae_slider elementor-element elementor-element-7b700532 e-con-full e-flex e-con e-child" data-eae-slider="2808" data-id="7b700532" data-element_type="container" data-settings="{&quot;background_background&quot;:&quot;classic&quot;}">
 		<div class="has_eae_slider elementor-element elementor-element-7d85fc6 e-con-full e-flex e-con e-child" data-eae-slider="89518" data-id="7d85fc6" data-element_type="container">
 				<div class="elementor-element elementor-element-0ec1758 elementor-widget elementor-widget-image" data-id="0ec1758" data-element_type="widget" data-widget_type="image.default">
-															<img width="552" height="87" src="https://olatechs.co.in/smooth/wp-content/uploads/2025/09/sf-logo.png" class="attachment-large size-large wp-image-647" alt="" />															</div>
+								<a href="index.html">
+									<img width="552" height="87" src="https://olatechs.co.in/smooth/wp-content/uploads/2025/09/sf-logo.png" class="attachment-large size-large wp-image-647" alt="" />
+								</a>
+							</div>
 				</div>
 		<div class="has_eae_slider elementor-element elementor-element-d6e0bbc e-con-full e-flex e-con e-child" data-eae-slider="35831" data-id="d6e0bbc" data-element_type="container">
 				</div>
@@ -607,3 +619,5 @@ const a=JSON.parse(document.getElementById("wp-emoji-settings").textContent),o=(
 </script>
 	</body>
 </html>
+
+

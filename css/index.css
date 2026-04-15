@@ -8,3 +8,23 @@
     font-size: 13px !important;
 }
 
+
+
+/* Global Background Updates */
+body, .site-content, .ast-container, #content, .elementor-page {
+    background-color: #FFFFFF !important;
+}
+
+/* Subtle Alternate Section Background */
+#content .elementor-section:nth-of-type(even), 
+#content .e-con.e-parent:nth-of-type(even) {
+    background-color: #FAF2EB !important;
+}
+
+/* Fix mobile dropdown z-index */
+.ekit-template-content-header,
+.elementor-nav-menu--dropdown,
+.ast-main-header-wrap {
+    position: relative;
+    z-index: 99999 !important;
+}
