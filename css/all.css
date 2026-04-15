@@ -1,0 +1,25 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+@media only screen and (max-width:600px){
+    .elementor-image-carousel{
+        z-index: -1 !important;
+    }
+
+    .elementor-7 .elementor-element.elementor-element-96bfe35 {
+        padding-left: 10px !important;
+        padding-right: 10px !important;
+    }
+    .elementor-7 .elementor-element.elementor-element-c6193df .elementor-heading-title {
+        font-family: Sans-serif !important;
+        font-size: 28px !important;
+        font-weight: 300 !important;
+        color: var(--e-global-color-fb4d929);
+    }
+
+}
+
